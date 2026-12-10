@@ -1,0 +1,1 @@
+const http=require("http");http.createServer((q,s)=>s.end("ok")).listen(process.env.PORT||3000);
